@@ -29,7 +29,7 @@ export function CalendarHeader({ currentDate, direction }) {
           animate="center"
           exit="exit"
           transition={{ duration: 0.6, ease: "easeInOut" }}
-          src="/bg.jpg"
+          src={`${import.meta.env.BASE_URL}bg.jpg`}
           alt="Month Hero"
           className="hero-image"
         />
